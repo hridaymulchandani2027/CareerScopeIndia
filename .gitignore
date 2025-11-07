@@ -1,0 +1,15 @@
+# Eclipse and IDE files
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+target/
+work/
+temp/
+
+# Tomcat runtime
+logs/
+
+# macOS system files
+.DS_Store

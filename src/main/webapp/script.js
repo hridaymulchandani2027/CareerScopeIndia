@@ -1,0 +1,4 @@
+window.addEventListener("load", () => {
+  const loader = document.getElementById("loading");
+  if (loader) loader.style.display = "none";
+});
